@@ -10,6 +10,8 @@ A restaurant opening a new location might need its menu, payment settings, websi
 - **Marketing data** — search performance, advertising reports and campaign tracking
 - **Customer enquiries** — AI chat, phone workflows and lead routing
 
-Our public projects focus on small tools that marketing teams can run in a browser without uploading client data.
+## [Keyword tools](https://github.com/SuperApplets/keyword-tools)
+
+Paste a campaign list to remove duplicate keywords or see which two-word phrases appear across multiple lines. Both tools run offline so client data stays in your browser.
 
 [Visit SuperApplets](https://superapplets.com/) · [Meet Tara Swain](https://github.com/taraswain)
