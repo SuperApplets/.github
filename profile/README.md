@@ -12,6 +12,8 @@ A restaurant opening a new location might need its menu, payment settings, websi
 
 ## [Keyword tools](https://github.com/SuperApplets/keyword-tools)
 
+**Try online** · [Duplicate keyword remover](https://originalweb.github.io/browser-tools/keyword-deduplicator/) · [Repeated phrase finder](https://originalweb.github.io/browser-tools/phrase-counter/)
+
 Paste a campaign list to remove duplicate keywords or see which two-word phrases appear across multiple lines. Both tools run offline so client data stays in your browser.
 
 [Visit SuperApplets](https://superapplets.com/) · [Meet Tara Swain](https://github.com/taraswain)
